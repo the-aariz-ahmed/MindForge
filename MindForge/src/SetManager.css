@@ -1,0 +1,49 @@
+.setmgr { max-width: 800px; margin: 0 auto 30px; padding: 20px; text-align: left; }
+
+.setmgr-tabs { display: flex; gap: 8px; margin-bottom: 20px; }
+.setmgr-tab { padding: 8px 18px; font-size: 13px; font-weight: 600; border: 1px solid #ccc; border-radius: 4px; background: #fff; color: #555; }
+.setmgr-tab:hover { background: #f0f0f0; }
+.setmgr-tab.active { background: #333; color: #fff; border-color: #333; }
+
+.setmgr-empty { color: #999; font-size: 14px; text-align: center; margin: 40px 0; }
+
+.setmgr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-bottom: 20px; }
+.setmgr-card { padding: 14px 16px; border: 1px solid #ddd; border-radius: 4px; background: #fff; cursor: pointer; }
+.setmgr-card:hover { background: #f8f8f8; }
+.setmgr-card.selected { border-color: #333; border-width: 2px; background: #f5f5f5; }
+
+.setmgr-card-name { font-size: 15px; font-weight: 700; color: #222; margin-bottom: 4px; display: flex; align-items: center; gap: 8px; }
+.setmgr-card-desc { font-size: 12px; color: #888; margin-bottom: 8px; }
+.setmgr-card-count { font-size: 12px; font-weight: 600; color: #666; }
+.setmgr-card-bottom { display: flex; justify-content: space-between; align-items: center; }
+.setmgr-card-actions { display: flex; gap: 6px; }
+
+.setmgr-edit-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.setmgr-edit-title { font-size: 16px; font-weight: 700; color: #222; margin: 0; }
+
+.setmgr-create { display: flex; flex-direction: column; gap: 12px; }
+
+.setmgr-cards-list { display: flex; flex-direction: column; gap: 8px; max-height: 350px; overflow-y: auto; padding-right: 4px; }
+.setmgr-card-input { display: flex; align-items: center; gap: 8px; }
+.setmgr-card-num { font-size: 12px; font-weight: 700; color: #999; min-width: 22px; text-align: center; }
+
+.setmgr-create-actions { display: flex; gap: 10px; justify-content: space-between; margin-top: 4px; }
+.setmgr-add-card { padding: 8px 16px; font-size: 13px; font-weight: 600; border: 1px dashed #bbb; border-radius: 4px; background: transparent; color: #666; }
+.setmgr-add-card:hover { background: #f5f5f5; }
+
+.setmgr-create-options { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 8px 12px; background: #f5f5f5; border-radius: 4px; }
+.setmgr-toggle { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 13px; }
+.setmgr-toggle input[type="checkbox"] { width: 16px; height: 16px; cursor: pointer; }
+.setmgr-toggle-label { font-weight: 600; color: #555; }
+
+.setmgr-count-control { display: flex; align-items: center; gap: 8px; }
+.setmgr-count-text { font-size: 13px; font-weight: 600; color: #555; }
+.setmgr-count-num { font-size: 15px; font-weight: 700; color: #222; min-width: 24px; text-align: center; }
+
+.setmgr-ai { display: flex; flex-direction: column; gap: 14px; }
+.setmgr-ai-topic { resize: vertical; min-height: 80px; font-family: inherit; line-height: 1.5; }
+.setmgr-ai-desc { color: #666; font-size: 14px; margin: 0; }
+.setmgr-ai-options { display: flex; gap: 10px; align-items: center; }
+.setmgr-ai-label { font-size: 13px; font-weight: 600; color: #555; display: flex; align-items: center; gap: 8px; }
+.setmgr-ai-select { padding: 6px 10px; font-size: 13px; border: 1px solid #ccc; border-radius: 4px; background: #fff; }
+.setmgr-ai-select:focus { outline: none; border-color: #666; }

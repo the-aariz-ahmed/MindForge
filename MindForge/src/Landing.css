@@ -1,0 +1,131 @@
+.landing {
+  --_noise-texture: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'><defs><filter id='n' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'><feTurbulence type='fractalNoise' baseFrequency='0.3' numOctaves='3' stitchTiles='stitch' result='t'/><feColorMatrix type='saturate' values='0' in='t' result='g'/><feComponentTransfer in='g' result='a'><feFuncA type='linear' slope='0.5'/></feComponentTransfer></filter></defs><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  --_noise-size: 6.9%;
+  --_gradient-blend-mode: normal;
+  --_gradient-blur: 40px;
+  --_gradient: radial-gradient(at 14.2% 80.2%, #ED831F 0px, transparent 50%),
+    radial-gradient(at 97.8% 12.2%, #E8B417 0px, transparent 50%),
+    radial-gradient(at 72.8% 87%, #D41919 0px, transparent 50%),
+    radial-gradient(at 82.3% 63.2%, #FF5500 0px, transparent 50%),
+    radial-gradient(at 19.1% 47.3%, #D6C43A 0px, transparent 50%),
+    radial-gradient(at 51.8% 42.1%, #D90B0B 0px, transparent 50%),
+    radial-gradient(at 27.8% 16.4%, #D41919 0px, transparent 50%);
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #000;
+  padding: 40px 20px;
+  overflow: hidden;
+}
+
+.landing-gradient {
+  position: absolute;
+  inset: 0;
+  background: var(--_gradient) #000;
+  mix-blend-mode: var(--_gradient-blend-mode);
+}
+
+.landing-noise {
+  position: absolute;
+  inset: 0;
+  background-image: var(--_noise-texture);
+  background-size: var(--_noise-size);
+  background-position: center;
+  background-repeat: repeat;
+  pointer-events: none;
+}
+
+.landing-frosted {
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(var(--_gradient-blur)) contrast(100%) brightness(100%);
+  -webkit-backdrop-filter: blur(var(--_gradient-blur)) contrast(100%) brightness(100%);
+  pointer-events: none;
+}
+
+
+.landing-logo {
+  width: 340px;
+  margin-bottom: 16px;
+}
+
+.landing-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 600px;
+  text-align: center;
+}
+
+.landing-tagline {
+  font-size: 16px;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 36px;
+}
+
+.landing-highlights {
+  display: flex;
+  gap: 14px;
+  width: 100%;
+  margin-bottom: 36px;
+}
+
+.landing-highlight {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 20px 14px;
+  background: rgba(255,255,255,0.14);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+  text-align: center;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.landing-highlight-icon {
+  font-size: 24px;
+  filter: grayscale(1);
+}
+
+.landing-highlight strong {
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.landing-highlight-desc {
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.4;
+  min-height: 0;
+}
+
+.landing-start-btn {
+  padding: 14px 36px;
+  font-size: 16px;
+  font-weight: 700;
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.landing-start-btn:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.landing-footer {
+  margin-top: 32px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.3);
+}

@@ -1,0 +1,50 @@
+.stats-container { max-width: 680px; margin: 0 auto; padding: 20px; text-align: left; }
+
+.stats-empty { text-align: center; padding: 60px 20px; }
+.stats-empty-text { color: #999; font-size: 15px; }
+
+.stats-hero { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 28px; }
+.stats-hero-card { display: flex; flex-direction: column; align-items: center; padding: 18px 10px; background: #f8f8f8; border: 1px solid #eee; border-radius: 8px; }
+.stats-hero-number { font-size: 28px; font-weight: 800; color: #222; line-height: 1; }
+.stats-hero-label { font-size: 11px; color: #888; margin-top: 6px; text-transform: uppercase; letter-spacing: 0.4px; font-weight: 600; }
+
+.stats-section { margin-bottom: 24px; }
+
+.stats-modes-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+.stats-mode-card { display: flex; flex-direction: column; align-items: center; padding: 14px 8px; background: #fff; border: 1px solid #e0e0e0; border-radius: 6px; gap: 4px; }
+.stats-mode-card.empty { opacity: 0.45; }
+.stats-mode-icon { font-size: 20px; }
+.stats-mode-label { font-size: 12px; font-weight: 700; color: #333; }
+.stats-mode-count { font-size: 11px; color: #888; }
+.stats-mode-score { font-size: 12px; font-weight: 700; color: #2e7d32; }
+
+.stats-inline-row { display: flex; gap: 24px; }
+.stats-inline-stat { display: flex; flex-direction: column; align-items: center; padding: 12px 24px; background: #f8f8f8; border: 1px solid #eee; border-radius: 6px; }
+.stats-inline-value { font-size: 22px; font-weight: 800; color: #333; }
+.stats-inline-label { font-size: 11px; color: #888; margin-top: 2px; }
+
+.stats-sets-row { display: flex; gap: 12px; }
+.stats-set-card { display: flex; flex-direction: column; align-items: center; padding: 16px 24px; border-radius: 6px; border: 1px solid #e0e0e0; flex: 1; max-width: 220px; }
+.stats-set-card.strong { background: #e8f5e9; border-color: #c8e6c9; }
+.stats-set-card.weak { background: #fff3e0; border-color: #ffe0b2; }
+.stats-set-emoji { font-size: 22px; margin-bottom: 4px; }
+.stats-set-name { font-size: 13px; font-weight: 700; color: #333; }
+.stats-set-score { font-size: 18px; font-weight: 800; color: #222; margin-top: 2px; }
+.stats-set-label { font-size: 10px; text-transform: uppercase; color: #888; letter-spacing: 0.4px; font-weight: 600; }
+
+.stats-recent { display: flex; flex-direction: column; gap: 0; }
+.stats-recent-row { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid #f0f0f0; font-size: 13px; }
+.stats-recent-mode { font-weight: 700; color: #555; text-transform: capitalize; width: 70px; flex-shrink: 0; }
+.stats-recent-set { flex: 1; color: #333; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stats-recent-score { font-weight: 700; color: #2e7d32; width: 50px; text-align: right; flex-shrink: 0; }
+.stats-recent-date { color: #aaa; font-size: 11px; width: 50px; text-align: right; flex-shrink: 0; }
+
+.stats-ai-loading { color: #888; font-size: 14px; font-style: italic; }
+.stats-ai-review { padding: 16px; background: #f8f8f8; border: 1px solid #e0e0e0; border-radius: 6px; font-size: 14px; line-height: 1.6; color: #333; }
+.stats-ai-review.error { background: #fef2f2; border-color: #fecaca; color: #991b1b; }
+
+@media (max-width: 600px) {
+  .stats-hero { grid-template-columns: repeat(2, 1fr); }
+  .stats-modes-grid { grid-template-columns: repeat(3, 1fr); }
+  .stats-sets-row { flex-direction: column; }
+}

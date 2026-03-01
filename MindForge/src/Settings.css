@@ -1,0 +1,27 @@
+.settings-container { max-width: 600px; margin: 0 auto; padding: 20px; text-align: left; }
+
+.settings-section { border: 1px solid #e0e0e0; border-radius: 8px; padding: 16px; }
+.settings-section + .settings-section { margin-top: 16px; }
+
+.status-list { display: flex; flex-direction: column; gap: 10px; }
+.status-row { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.status-dot.up { background: #34a853; }
+.status-dot.down { background: #ea4335; }
+.status-dot.checking { background: #999; }
+.status-label { color: #555; min-width: 120px; }
+.status-value { color: #222; font-weight: 500; }
+.models-row { padding-left: 18px; }
+
+.settings-toggle-row { display: flex; align-items: center; justify-content: space-between; }
+.settings-toggle-label { font-size: 14px; color: #333; }
+.settings-toggle { width: 44px; height: 24px; border-radius: 12px; border: 1px solid #ccc; background: #ddd; padding: 2px; cursor: pointer; position: relative; }
+.settings-toggle.on { background: #111; border-color: #111; }
+.settings-toggle-knob { display: block; width: 18px; height: 18px; border-radius: 50%; background: #fff; transition: transform 0.15s ease; }
+.settings-toggle.on .settings-toggle-knob { transform: translateX(20px); }
+
+.settings-confirm-reset { padding: 14px; background: #fef2f2; border: 1px solid #fecaca; border-radius: 6px; }
+.settings-confirm-text { font-size: 13px; color: #991b1b; margin-bottom: 10px; }
+.settings-confirm-actions { display: flex; gap: 8px; }
+.settings-reset-confirm { padding: 7px 14px; font-size: 13px; font-weight: 700; background: #c0392b; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+.settings-reset-confirm:hover { background: #a93226; }
